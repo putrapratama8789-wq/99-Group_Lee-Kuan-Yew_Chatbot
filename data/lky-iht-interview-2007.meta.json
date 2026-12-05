@@ -1,0 +1,46 @@
+{
+  "document_id": "lky-iht-interview-2007",
+  "source_file": "lky-iht-interview-2007.txt",
+  "title": "International Herald Tribune Interview with Lee Kuan Yew",
+  "source_type": "interview",
+  "date": "2007-08-24",
+  "year": 2007,
+  "location": "Istana, Singapore",
+  "interviewee": {
+    "name": "Lee Kuan Yew",
+    "role_at_time": "Minister Mentor of Singapore",
+    "former_role": "Prime Minister of Singapore (1959-1990)"
+  },
+  "interviewers": [
+    {
+      "name": "Leonard M. Apcar",
+      "role": "Deputy Managing Editor, International Herald Tribune"
+    },
+    {
+      "name": "Wayne Arnold",
+      "role": "Singapore Correspondent, International Herald Tribune"
+    },
+    {
+      "name": "Seth Mydans",
+      "role": "Southeast Asia Bureau Chief, International Herald Tribune"
+    }
+  ],
+  "publication": "International Herald Tribune",
+  "topics": [
+    "singapore_survival",
+    "pragmatism_vs_ideology",
+    "small_state_geopolitics",
+    "china_rise_and_asean",
+    "us_foreign_policy",
+    "india_regional_influence",
+    "english_working_language",
+    "asian_values_and_generations",
+    "climate_change_and_dikes",
+    "meritocracy_and_governance",
+    "attracting_mncs_and_cpf"
+  ],
+  "chunking_notes": {
+    "speaker_labels": ["Interviewer:", "Lee Kuan Yew:"],
+    "separator": "\n\n"
+  }
+}
